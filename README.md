@@ -65,6 +65,18 @@
 
 ---
 
+## 其他开源小项目
+
+都是 AI 辅助开发的小工具；不是每个都调用大模型，但都有真能用的功能和跑过的测试。
+
+| 项目 | 一句话 | 技术 |
+| :--- | :--- | :--- |
+| [衣柜档案](https://github.com/pythonwalden/wardrobe-ledger) | 学生的衣服管理：记位置、穿着次数和该不该洗。 | Python · SQLite · 桌面 / 浏览器 |
+| [写日记 Daybook](https://github.com/pythonwalden/daybook) | 五个问题，把一天的花费和日记一起写好。 | Python · PySide6 · WPS |
+| [生日邮局](https://github.com/pythonwalden/birthday-calendar-miniapp) | 记公历、农历与闰月生日；好友扫码申请，同意后互见。 | Taro 4 · React · 微信云开发 |
+
+---
+
 <details>
 <summary><strong>我怎么和多个 AI Agent 一起做项目</strong></summary>
 
