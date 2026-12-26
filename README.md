@@ -1,101 +1,69 @@
-<div align="center">
-  <a href="https://huangzhenyang.cn"><img src="assets/banner.png" alt="黄震阳的个人网站：一些关于我的卡片。AI Agent、CampusOps、粉红海星小小派。" width="100%"></a>
-</div>
+<a href="https://huangzhenyang.cn/"><img src="assets/walden.png" width="100%" alt="黄震阳 Walden，哈尔滨。点击前往个人网站 huangzhenyang.cn"></a>
 
 <p align="center">
-  <a href="https://huangzhenyang.cn"><img src="https://img.shields.io/badge/WEBSITE-huangzhenyang.cn-e6532e?style=for-the-badge&labelColor=1b2a22" alt="个人网站"></a>
-  <a href="https://campusops.huangzhenyang.cn"><img src="https://img.shields.io/badge/LIVE-CampusOps-1b2a22?style=for-the-badge&labelColor=ff8654" alt="CampusOps 在线体验"></a>
-  <a href="mailto:2459889854@qq.com"><img src="https://img.shields.io/badge/EMAIL-2459889854%40qq.com-c45778?style=for-the-badge&labelColor=1b2a22" alt="邮箱"></a>
+  <a href="https://huangzhenyang.cn/"><strong>个人网站 ↗</strong></a> · <a href="https://huangzhenyang.cn/#projects">作品集</a> · <a href="https://huangzhenyang.cn/#internships">实习经历</a> · <a href="mailto:2459889854@qq.com">联系我</a>
 </p>
 
-## 嗨，我是黄震阳。
+我在**哈尔滨工业大学**读计算机技术硕士，本科毕业于郑州大学。目前在学世界模型，也在做 AI Agent 应用。
 
-在哈尔滨读计算机技术硕士，本科在郑州大学读计算机科学与技术。2003 年出生，江苏南通人。
+我写过一个让 AI 老师轮流提问的模拟考场，也用 Blender 搭了自己的北向卧室。前者让人提前练习怎么接住追问，后者让我看清多开一盏落地灯究竟有多大区别。
 
-喜欢把脑子里冒出来的小点子，做成真的能点开、能用的东西。
+## 校园里的 AI 助手
 
-最近在做的事都跟 **AI Agent** 有关：模型怎么查资料、怎么调用工具、怎么和人一起把事情办成。
+**[CampusOps · 校园事务工作台](https://github.com/pythonwalden/CampusOps)**　 [打开演示 ↗](https://campusops.huangzhenyang.cn/)
 
----
+约场地、发跑腿，既可以自己填表，也可以交给「小航」起草。它先查校园手册，附上出处，等你确认后再提交。即使模型不可用，表单也照常工作。
 
-## 五张小卡，认识我
+<sub>React · TypeScript · Node.js · SQLite　 / 　个人演示项目，使用模拟数据</sub>
 
-| 卡片 | 上面写着 |
-| :---: | :--- |
-| **01 人物** | 工科生的底色，也爱想些产品和小设计。 |
-| **02 项目** | **CampusOps**：约场地、发跑腿、接单，还有一位会查手册、能代填的辅导员「小航」。 |
-| **03 现在** | 在读研，在做 AI Agent，也还在学着把东西做得更好。 |
-| **04 实习** | 重庆天罡智能 · Agent 实习生；河南星火众创 · 网页开发实习生。 |
-| **05 学习** | 网络安全、Python、PyTorch、Transformer、世界模型——今年想弄明白的五件事。 |
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://hit.huangzhenyang.cn/"><img src="assets/hit-interview-top.webp" width="100%" alt="复试面试模拟的候场页与四轮面试流程"></a></td>
+<td width="50%" align="center"><a href="https://defense.huangzhenyang.cn/"><img src="assets/defense-room-top.webp" width="100%" alt="研辩室 DefenseRoom 的答辩资料与演练设置"></a></td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://hit.huangzhenyang.cn/">复试面试模拟 ↗</a></h3>
+<p>开麦练四轮面试。两位 AI 老师轮流提问、独立评分，结束后可逐轮回看回答。</p>
+</td>
+<td valign="top">
+<h3><a href="https://defense.huangzhenyang.cn/">研辩室 ↗</a></h3>
+<p>带上 PPT 预演开题或毕业答辩。主席主持，三位 AI 委员结合讲解和幻灯片追问。</p>
+</td>
+</tr>
+</table>
 
-完整的卡片在这里 → **[huangzhenyang.cn](https://huangzhenyang.cn)**
+[了解两场模拟的流程与评分方式 ↗](https://huangzhenyang.cn/#ai-practice)
 
----
+## 我的卧室和书桌
 
-## 网站里住着一只粉红海星
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://room.huangzhenyang.cn/"><img src="assets/room-light-lab.webp" width="100%" alt="北向卧室中书桌和床头的照明效果"></a></td>
+<td width="50%" align="center"><a href="https://github.com/pythonwalden/biliprogress"><img src="assets/biliprogress.webp" width="100%" alt="学进度 BiliProgress 在 Android 平板顶部显示整门课的进度"></a></td>
+</tr>
+<tr>
+<td valign="top">
+<h3>卧室光照实验室</h3>
+<p>用 Blender 重建卧室，从两个机位渲染 96 种光照组合。拖动分隔线，对比开灯前后的变化。</p>
+<a href="https://room.huangzhenyang.cn/">开灯 ↗</a> · <a href="https://github.com/pythonwalden/room-light-lab">源码</a>
+</td>
+<td valign="top">
+<h3>学进度</h3>
+<p>在 Android 上看 B 站课程时，自动识别合集和多 P 视频，在屏幕顶部显示整门课的进度。</p>
+<a href="https://github.com/pythonwalden/biliprogress/releases/latest">APK ↗</a> · <a href="https://github.com/pythonwalden/biliprogress">源码</a>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="assets/xiaopiaopai.png" alt="粉红海星小小派" width="150">
-</p>
+**[SystemPanel](https://github.com/pythonwalden/SystemPanel)**　回到 Windows 桌面就能看到 CPU、内存、GPU 占用率和 CPU 温度，还能从托盘控制联想拯救者的风扇。
 
-它叫 **小小派**，住在我的网站右下角。关于我是谁、在学什么、做过什么项目，都可以问它。
+## 生活里的小工具
 
-它只负责聊天，不会改网站数据；整个网站每天共享 **10 个问题** 的额度——省着点问，明天还会再见。
-
-**[去找小小派聊两句 →](https://huangzhenyang.cn)**
-
----
-
-## 代表项目 · CampusOps
-
-> 一个「手动优先」的校园事务工作台：场地预约、跑腿广场，以及常驻在右侧的辅导员小航。
-
-<a href="https://campusops.huangzhenyang.cn"><img src="assets/campusops.png" alt="CampusOps 线上首页：约场地表单、场地空档与右侧的辅导员小航面板。" width="100%"></a>
-
-- **手动操作不用等模型。** 约场地、发跑腿、接单、取消都有直接可点的按钮和表单；小航是帮手，不是门槛。
-- **AI 负责起草，人保留决定权。** 小航先查校园手册并给出来源；需要办事时生成预约 / 跑腿草案，用户确认后才写入，提交前重新校验。
-- **把整条路走完。** 产品、交互、接口、前后端、部署都是我自己做的：React + TypeScript + Node.js + SQLite，腾讯云 Lighthouse、systemd、Caddy 与 HTTPS。
-- **用证据说话。** 22 个脚本化场景与 117 项自动化测试，覆盖歧义、权限、重试、额度与异常流程。
-
-<p align="center">
-  <a href="https://campusops.huangzhenyang.cn"><strong>在线体验</strong></a> · <a href="https://github.com/pythonwalden/CampusOps"><strong>查看源码</strong></a>
-</p>
-
-<sub>作品使用合成演示数据，非学校官方系统；22 个离线场景使用脚本化 mock 模型，不代表真实模型的准确率。</sub>
-
----
-
-## 其他开源小项目
-
-都是 AI 辅助开发的小工具；不是每个都调用大模型，但都有真能用的功能和跑过的测试。
-
-| 项目 | 一句话 | 技术 |
-| :--- | :--- | :--- |
-| [衣柜档案](https://github.com/pythonwalden/wardrobe-ledger) | 学生的衣服管理：记位置、穿着次数和该不该洗。 | Python · SQLite · 桌面 / 浏览器 |
-| [写日记 Daybook](https://github.com/pythonwalden/daybook) | 五个问题，把一天的花费和日记一起写好。 | Python · PySide6 · WPS |
-| [生日邮局](https://github.com/pythonwalden/birthday-calendar-miniapp) | 记公历、农历与闰月生日；好友扫码申请，同意后互见。 | Taro 4 · React · 微信云开发 |
+- **[衣柜档案](https://github.com/pythonwalden/wardrobe-ledger)**　换季找衣服时，按照片查它收在哪儿、穿过几次、该不该洗。
+- **[写日记 Daybook](https://github.com/pythonwalden/daybook)**　睡前回答五个问题，把当天的花费和日记一起写进 WPS。
+- **[生日邮局](https://github.com/pythonwalden/birthday-calendar-miniapp)**　在微信里记公历、农历和闰月生日，好友扫码申请，双方同意后互相可见。
 
 ---
 
-<details>
-<summary><strong>我怎么和多个 AI Agent 一起做项目</strong></summary>
-
-<br>
-
-> 多 Agent 协作，不等于把判断外包。
-
-1. **先写契约**：把接口、数据边界、验收标准写下来，不把「感觉差不多」当验收。
-2. **再分发**：把前端、后端、测试、审查拆成独立工作包，交给多个 Agent 并并行推进。
-3. **跑证据**：类型检查、测试、页面截图、线上请求；不通过就退回重做。
-4. **我来收口**：读 diff、查日志、验证数据和权限，哪些留下、哪些退回，由我决定。
-
-这说的是我的开发协作方式，不是说 CampusOps 的产品架构是一个多 Agent 系统。
-
-</details>
-
----
-
-<p align="center">
-  <i>一张张关于我的小卡片，还在慢慢长。</i><br><br>
-  <a href="https://huangzhenyang.cn"><strong>huangzhenyang.cn</strong></a> · <a href="mailto:2459889854@qq.com">2459889854@qq.com</a>
-</p>
+<p align="center">想多了解我，可以去<a href="https://huangzhenyang.cn/">个人小站</a>找右下角的粉红海星「小小派」聊聊。</p>
