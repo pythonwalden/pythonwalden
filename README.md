@@ -27,7 +27,7 @@
 
 ## 开源项目
 
-[CampusOps](https://github.com/pythonwalden/CampusOps) 专门处理对话助手的写入权限。助手起草场地预约或跑腿订单，用户确认后，服务端重新校验并在同一事务内提交。重复确认返回已有回执。[查看确认逻辑](https://github.com/pythonwalden/CampusOps/blob/main/server/guard/confirm.ts)
+[CampusOps](https://github.com/pythonwalden/CampusOps) 专门处理对话助手的写入权限。助手起草场地预约或跑腿订单，用户确认后，服务端重新校验并在同一事务内提交。重复确认返回已有回执。个人主页上的小小派也使用这套后端，问答额度单独计算，模型超时后自动切换备用号池。[查看确认逻辑](https://github.com/pythonwalden/CampusOps/blob/main/server/guard/confirm.ts)
 
 | 项目 | 实现要点 | 链接 |
 | --- | --- | --- |
