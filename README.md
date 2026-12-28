@@ -32,8 +32,8 @@
 | 项目 | 实现要点 | 链接 |
 | --- | --- | --- |
 | **校园事务工作台**<br>CampusOps | 校园场地预约、跑腿订单和手册检索。 | [体验](https://campusops.huangzhenyang.cn/) · [源码](https://github.com/pythonwalden/CampusOps) |
-| **学进度**<br>BiliProgress | 跟随 B 站显示整门课的播放进度，切出时自动隐藏。 | [测试版 APK](https://github.com/pythonwalden/biliprogress/releases/latest) · [源码](https://github.com/pythonwalden/biliprogress) |
-| **时隙**<br>DayEdge | 用屏幕右侧的时间条显示自习时段已过的比例，休息时自动隐藏。 | [测试版 APK](https://github.com/pythonwalden/dayedge/releases/latest) · [源码](https://github.com/pythonwalden/dayedge) |
+| **学进度**<br>BiliProgress | 跟随 B 站显示整门课的播放进度，切出时自动隐藏。 | [APK](https://github.com/pythonwalden/biliprogress/releases/latest)<br>[源码](https://github.com/pythonwalden/biliprogress) |
+| **时隙**<br>DayEdge | 右侧时间条显示自习时段进度，休息时自动隐藏。 | [APK](https://github.com/pythonwalden/dayedge/releases/latest)<br>[源码](https://github.com/pythonwalden/dayedge) |
 | **卧室光照实验室**<br>Room Light Lab | Blender 分层渲染与 NumPy 合成，两个机位分别对照 96 种光照。 | [体验](https://room.huangzhenyang.cn/) · [源码](https://github.com/pythonwalden/room-light-lab) |
 | **回声矩阵**<br>Attention Echo | 从 BERT Tiny 预训练权重计算两层注意力矩阵，对比同一句英文的词元关系。 | [源码](https://github.com/pythonwalden/attention-echo) · [预览](https://github.com/pythonwalden/attention-echo/blob/main/preview.png) |
 | **星海手札**<br>Stella Atlas | 按日期计算近似月相，用球面法向绘制明暗分界。 | [源码](https://github.com/pythonwalden/stella-atlas) · [预览](https://github.com/pythonwalden/stella-atlas/blob/main/preview.png) |
