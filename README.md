@@ -35,7 +35,7 @@
 | **简页**<br>Jianli Paper | 实时预览 A4 简历，智能分页并导出 PDF。用 CLI 按本地目录管理不同岗位的版本。 | [体验](https://huangzhenyang.cn/resume/) · [介绍](https://huangzhenyang.cn/#jianli) · [源码](https://github.com/pythonwalden/jianli-paper) |
 | **学进度**<br>BiliProgress | 跟随 B 站显示整门课的播放进度，切出时自动隐藏。 | [APK](https://github.com/pythonwalden/biliprogress/releases/latest)<br>[源码](https://github.com/pythonwalden/biliprogress) |
 | **时隙**<br>DayEdge | 三段自习独立计时。Windows 靠左，支持登录自启和鼠标穿透。Android 靠右。 | [Windows](https://github.com/pythonwalden/dayedge/releases/latest/download/DayEdge.exe) · [APK](https://github.com/pythonwalden/dayedge/releases/latest/download/DayEdge.apk)<br>[源码](https://github.com/pythonwalden/dayedge) |
-| **卧室光照实验室**<br>Room Light Lab | Blender 分层渲染与 NumPy 合成，两个机位分别对照 96 种光照。 | [体验](https://room.huangzhenyang.cn/) · [源码](https://github.com/pythonwalden/room-light-lab) |
+| **卧室光照实验室**<br>Room Light Lab | Blender 参数化建模五支球拍，NumPy 合成 96 种双机位光照。 | [体验](https://room.huangzhenyang.cn/) · [图集](https://github.com/pythonwalden/room-light-lab#洞洞板上的五支球拍)<br>[源码](https://github.com/pythonwalden/room-light-lab) |
 | **回声矩阵**<br>Attention Echo | 从 BERT Tiny 预训练权重计算两层注意力矩阵，对比同一句英文的词元关系。 | [源码](https://github.com/pythonwalden/attention-echo) · [预览](https://github.com/pythonwalden/attention-echo/blob/main/preview.png) |
 | **星海手札**<br>Stella Atlas | 按日期计算近似月相，用球面法向绘制明暗分界。 | [源码](https://github.com/pythonwalden/stella-atlas) · [预览](https://github.com/pythonwalden/stella-atlas/blob/main/preview.png) |
 | **极光片头**<br>Aurora Intro | 用动态透明遮罩衔接视频与实时桌面。 | [源码](https://github.com/pythonwalden/aurora-intro) · [预览](https://github.com/pythonwalden/aurora-intro/blob/main/preview.png) |
