@@ -32,7 +32,7 @@
 | 项目 | 实现要点 | 链接 |
 | --- | --- | --- |
 | **校园事务工作台**<br>CampusOps | 校园场地预约、跑腿订单和手册检索。 | [体验](https://campusops.huangzhenyang.cn/) · [源码](https://github.com/pythonwalden/CampusOps) |
-| **项目助手**<br>Project Dock | 在 DeepSeek Harness 旁查看本人和模型执行的 SSH 命令与回显，连接网页，核对待推送文件并运行部署脚本。 | [源码](https://github.com/pythonwalden/dsh-project-dock) · [教程](https://github.com/pythonwalden/dsh-project-dock/blob/main/docs/guide.md) |
+| **项目助手**<br>Project Dock | 在 DeepSeek Harness 中查看 SSH 回显、连接网页并部署。推送前自动标注新增、修改和删除的文件。 | [源码](https://github.com/pythonwalden/dsh-project-dock) · [教程](https://github.com/pythonwalden/dsh-project-dock/blob/main/docs/guide.md) |
 | **简页**<br>Jianli Paper | 实时预览 A4 简历，智能分页并导出 PDF。网页和 CLI 共用本地岗位文件夹，按岗位配对保存 JSON 和 PDF。 | [体验](https://huangzhenyang.cn/resume/) · [介绍](https://huangzhenyang.cn/#jianli) · [源码](https://github.com/pythonwalden/jianli-paper) |
 | **星伴**<br>StarEdge | 用 Canvas 根据天气和当地日出日落绘制 Edge 新标签页。用原生标签组给网页加色条，保留已有分组，可一键还原。 | [体验](https://huangzhenyang.cn/staredge/) · [下载](https://github.com/pythonwalden/staredge/releases/latest/download/StarEdge.zip) · [源码](https://github.com/pythonwalden/staredge) |
 | **学进度**<br>BiliProgress | 跟随 B 站显示整门课的播放进度，切出时自动隐藏。 | [APK](https://github.com/pythonwalden/biliprogress/releases/latest)<br>[源码](https://github.com/pythonwalden/biliprogress) |
