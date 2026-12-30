@@ -32,7 +32,7 @@
 | 项目 | 实现要点 | 链接 |
 | --- | --- | --- |
 | **校园事务工作台**<br>CampusOps | 校园场地预约、跑腿订单和手册检索。 | [体验](https://campusops.huangzhenyang.cn/) · [源码](https://github.com/pythonwalden/CampusOps) |
-| **简页**<br>Jianli Paper | 实时预览 A4 简历，智能分页并导出 PDF。用 CLI 按本地目录管理不同岗位的版本。 | [体验](https://huangzhenyang.cn/resume/) · [介绍](https://huangzhenyang.cn/#jianli) · [源码](https://github.com/pythonwalden/jianli-paper) |
+| **简页**<br>Jianli Paper | 实时预览 A4 简历，智能分页并导出 PDF。网页和 CLI 共用本地文件夹，一次保存更新 JSON 和 PDF。 | [体验](https://huangzhenyang.cn/resume/) · [介绍](https://huangzhenyang.cn/#jianli) · [源码](https://github.com/pythonwalden/jianli-paper) |
 | **学进度**<br>BiliProgress | 跟随 B 站显示整门课的播放进度，切出时自动隐藏。 | [APK](https://github.com/pythonwalden/biliprogress/releases/latest)<br>[源码](https://github.com/pythonwalden/biliprogress) |
 | **时隙**<br>DayEdge | 三段自习独立计时。Windows 靠左，支持登录自启和鼠标穿透。Android 靠右。 | [Windows](https://github.com/pythonwalden/dayedge/releases/latest/download/DayEdge.exe) · [APK](https://github.com/pythonwalden/dayedge/releases/latest/download/DayEdge.apk)<br>[源码](https://github.com/pythonwalden/dayedge) |
 | **卧室光照实验室**<br>Room Light Lab | Blender 参数化建模五支球拍，NumPy 合成 96 种双机位光照。 | [体验](https://room.huangzhenyang.cn/) · [图集](https://github.com/pythonwalden/room-light-lab#洞洞板上的五支球拍)<br>[源码](https://github.com/pythonwalden/room-light-lab) |
