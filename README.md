@@ -49,7 +49,7 @@
 | **星伴**<br>StarEdge | 用 Canvas 根据天气和当地日出日落绘制 Edge 新标签页。用原生标签组给网页加色条，保留已有分组，可一键还原。 | [体验](https://huangzhenyang.cn/staredge/) · [下载](https://github.com/pythonwalden/staredge/releases/latest/download/StarEdge.zip) · [源码](https://github.com/pythonwalden/staredge) |
 | **学进度**<br>BiliProgress | 跟随 B 站显示整门课的播放进度，切出时自动隐藏。 | [APK](https://github.com/pythonwalden/biliprogress/releases/latest)<br>[源码](https://github.com/pythonwalden/biliprogress) |
 | **时隙**<br>DayEdge | 三段自习独立计时。Windows 靠左，支持登录自启和鼠标穿透。Android 靠右。 | [Windows](https://github.com/pythonwalden/dayedge/releases/latest/download/DayEdge.exe) · [APK](https://github.com/pythonwalden/dayedge/releases/latest/download/DayEdge.apk)<br>[源码](https://github.com/pythonwalden/dayedge) |
-| **左屿**<br>LeftDock | Windows 桌面侧栏。鼠标贴左展开，按分类或搜索打开文件和应用，移开自动收起。 | [Windows](https://github.com/pythonwalden/leftdock/releases/latest/download/LeftDock.exe)<br>[源码](https://github.com/pythonwalden/leftdock) |
+| **左屿**<br>LeftDock | Windows 贴边侧栏，支持分类搜索。三色图标直达此电脑、桌面和回收站。 | [Windows](https://github.com/pythonwalden/leftdock/releases/latest/download/LeftDock.exe)<br>[源码](https://github.com/pythonwalden/leftdock) |
 | **卧室光照实验室**<br>Room Light Lab | Blender 参数化建模五支球拍，NumPy 合成 96 种双机位光照。 | [体验](https://room.huangzhenyang.cn/) · [图集](https://github.com/pythonwalden/room-light-lab#洞洞板上的五支球拍)<br>[源码](https://github.com/pythonwalden/room-light-lab) |
 | **回声矩阵**<br>Attention Echo | 从 BERT Tiny 预训练权重计算两层注意力矩阵，对比同一句英文的词元关系。 | [源码](https://github.com/pythonwalden/attention-echo) · [预览](https://github.com/pythonwalden/attention-echo/blob/main/preview.png) |
 | **星海手札**<br>Stella Atlas | 按日期计算近似月相，用球面法向绘制明暗分界。 | [源码](https://github.com/pythonwalden/stella-atlas) · [预览](https://github.com/pythonwalden/stella-atlas/blob/main/preview.png) |
