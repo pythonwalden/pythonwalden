@@ -29,7 +29,7 @@
 
 ### [PadBridge · Android 平板上的 Codex 会话客户端](https://github.com/pythonwalden/padbridge)
 
-一个在小米平板上使用的个人项目。我用 Java 和 Node.js 把平板接到 Windows 上已有的 Codex 会话。读取较慢时显示加载提示，平板任务运行时用小浮窗标记状态。每轮可以切换控制目标，也能在确认后单次预览电脑主屏。平板启动的任务可以在同一轮插话，桌面持有任务时，可以查看并撤回平板发出的排队消息。
+一个在小米平板上使用的个人项目。我用 Java 和 Node.js 把平板接到 Windows 上已有的 Codex 会话。我让桥接按轮次读取进度，减少长对话重复传输。平板可在桥接任务中插话或中断，桌面保留写入权时可等待原会话释放。
 
 [![PadBridge 平板端实界面，使用骑行记录演示数据](assets/padbridge.png)](https://github.com/pythonwalden/padbridge)
 
