@@ -33,7 +33,7 @@
 
 [![PadBridge 平板端实界面，使用骑行记录演示数据](assets/padbridge.png)](https://github.com/pythonwalden/padbridge)
 
-最难判断的是任务是否还在跑。一次长对话里，图片把任务开始标记挤出了 16 MiB 的读取窗口。我改成首次回溯定位、后续增量检查，并用万轮模拟历史检查翻页顺序。连续切换 500 次轮次，验证旧的停止和插话请求不会误投。
+判断任务是否还在跑时，我会按轮次核对中断记录，避免把短暂的同步异常显示为任务停止。一次长对话里，图片把任务开始标记挤出了 16 MiB 的读取窗口。我改成首次回溯定位、后续增量检查，并用万轮模拟历史检查翻页顺序。连续切换 500 次轮次，验证旧的停止和插话请求不会误投。
 
 [工程拆解](https://github.com/pythonwalden/padbridge/blob/main/docs/engineering.md) · [本地构建](https://github.com/pythonwalden/padbridge#安装) · [界面预览](https://huangzhenyang.cn/#padbridge)
 
