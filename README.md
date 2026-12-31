@@ -27,6 +27,18 @@
 
 ## 开源项目
 
+### [PadBridge · Android 平板上的 Codex 会话客户端](https://github.com/pythonwalden/padbridge)
+
+一个在小米平板上使用的个人项目。我用 Java 和 Node.js 把平板接到 Windows 上已有的 Codex 会话。平板启动的任务可以在同一轮插话，桌面持有的任务则显示排队状态。
+
+[![PadBridge 平板端实界面，使用骑行记录演示数据](assets/padbridge.png)](https://github.com/pythonwalden/padbridge)
+
+最难判断的是任务是否还在跑。一次长对话里，图片把任务开始标记挤出了 16 MiB 的读取窗口。我改成首次回溯定位、后续增量检查，并给重复提交和旧轮次误投加了回归测试。
+
+[工程拆解](https://github.com/pythonwalden/padbridge/blob/main/docs/engineering.md) · [本地构建](https://github.com/pythonwalden/padbridge#安装) · [界面预览](https://huangzhenyang.cn/#padbridge)
+
+### 其他开源项目
+
 [CampusOps](https://github.com/pythonwalden/CampusOps) 专门处理对话助手的写入权限。助手起草场地预约或跑腿订单，用户确认后，服务端重新校验并在同一事务内提交。重复确认返回已有回执。个人主页上的小小派也使用这套后端，问答额度单独计算，模型超时后自动切换备用号池。[查看确认逻辑](https://github.com/pythonwalden/CampusOps/blob/main/server/guard/confirm.ts)
 
 | 项目 | 实现要点 | 链接 |
