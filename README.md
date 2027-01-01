@@ -29,7 +29,7 @@
 
 ### [PadBridge · Android 平板上的 Codex 会话客户端](https://github.com/pythonwalden/padbridge)
 
-一个在小米平板上使用的个人项目。我用 Java 和 Node.js 把平板接到 Windows 上已有的 Codex 会话。在电脑旁可用局域网或蓝牙直连，离开后可选加密中转。我让桥接按轮次读取进度，减少长对话重复传输。文件引用只显示文件名，复制时省去电脑目录。平板可在桥接任务中插话或中断，直接点选普通问题，对应用重启单独确认。
+一个在小米平板上使用的个人项目。我用 Java 和 Node.js 把平板接到 Windows 上已有的 Codex 会话。在电脑旁可用局域网或蓝牙直连，离开后可选加密中转。断线后，平板先核对消息回执，文件从电脑确认的位置续传。文件引用只显示文件名，复制时省去电脑目录。平板可在桥接任务中插话或中断，直接点选普通问题，对应用重启单独确认。
 
 [![PadBridge 平板端实界面，使用骑行记录演示数据](assets/padbridge.png)](https://github.com/pythonwalden/padbridge)
 
