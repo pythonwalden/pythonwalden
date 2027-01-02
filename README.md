@@ -46,6 +46,7 @@
 | **校园事务工作台**<br>CampusOps | 校园场地预约、跑腿订单和手册检索。 | [体验](https://campusops.huangzhenyang.cn/) · [源码](https://github.com/pythonwalden/CampusOps) |
 | **项目助手**<br>Project Dock | 在 DeepSeek Harness 中查看 SSH 回显、连接网页并部署。推送前自动标注新增、修改和删除的文件。 | [源码](https://github.com/pythonwalden/dsh-project-dock) · [教程](https://github.com/pythonwalden/dsh-project-dock/blob/main/docs/guide.md) |
 | **简页**<br>Jianli Paper | 实时预览 A4 简历，智能分页并导出 PDF。25 个本地 MCP 工具支持按岗位编辑主简历、逐页预览，与网页和 CLI 共用 JSON 和 PDF。 | [体验](https://huangzhenyang.cn/resume/) · [介绍](https://huangzhenyang.cn/#jianli) · [源码](https://github.com/pythonwalden/jianli-paper) |
+| **投递看板**<br>JobPilot | 只读 Excel 台账，按岗位关联实投简历、回执和跟进计划，支持 PDF 文件校验与筛选导出。 | [预览](https://github.com/pythonwalden/jobpilot-dashboard/blob/main/docs/overview.png) · [源码](https://github.com/pythonwalden/jobpilot-dashboard) |
 | **星伴**<br>StarEdge | 按天气与日照绘制 Edge 新标签页，支持书签导入、个人配置迁移和可还原的标签色条。Windows 提供安装脚本。 | [体验](https://huangzhenyang.cn/staredge/) · [下载](https://github.com/pythonwalden/staredge/releases/latest/download/StarEdge.zip) · [源码](https://github.com/pythonwalden/staredge) |
 | **学进度**<br>BiliProgress | 跟随 B 站显示整门课的播放进度，切出时自动隐藏。 | [APK](https://github.com/pythonwalden/biliprogress/releases/latest)<br>[源码](https://github.com/pythonwalden/biliprogress) |
 | **时隙**<br>DayEdge | 三段自习独立计时。Windows 靠左，支持登录自启和鼠标穿透。Android 靠右。 | [Windows](https://github.com/pythonwalden/dayedge/releases/latest/download/DayEdge.exe) · [APK](https://github.com/pythonwalden/dayedge/releases/latest/download/DayEdge.apk)<br>[源码](https://github.com/pythonwalden/dayedge) |
